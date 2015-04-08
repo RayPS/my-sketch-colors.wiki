@@ -1,5 +1,3 @@
-# Restore your colors
-
 Copy and paste the following commands into Terminal and press return to run.
 
 ##### If you are using AppStore Version:
